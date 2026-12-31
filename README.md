@@ -1,12 +1,12 @@
 # zx的摄影展
 
-**摄影馆网址**　<https://gicp.fun/s/tl1htn/?v=240>
+**摄影馆网址**　<https://gicp.fun/s/tl1htn/?v=241>
 
 2026.12.30 — 2027.01.14
 
-[![樱花树下，1915 号红门。点击进入摄影展。](entrance.webp)](https://gicp.fun/s/tl1htn/?v=240)
+[![樱花树下，1915 号红门。点击进入摄影展。](entrance.webp)](https://gicp.fun/s/tl1htn/?v=241)
 
-## [推门入馆　→](https://gicp.fun/s/tl1htn/?v=240)
+## [推门入馆　→](https://gicp.fun/s/tl1htn/?v=241)
 
 122 幅摄影作品　·　12 本摄影书　·　1 间放映室
 
@@ -14,4 +14,4 @@
 
 **电脑**　用 WASD 或方向键行走，按 F 观赏。进入放映室后，按 E 入座，空格播放。
 
-喜欢哪一幅，就在照片下方点一颗心。
+点开「观赏」后，可以在照片下方点赞或留言。
